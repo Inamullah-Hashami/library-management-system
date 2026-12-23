@@ -1,0 +1,4 @@
+{
+  "phpserver.port": 8001,
+  "phpserver.ip": "127.0.0.1"
+}

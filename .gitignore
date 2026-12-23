@@ -1,0 +1,8 @@
+/assets/uploads/*
+!/assets/uploads/.htaccess
+!/assets/uploads/.gitkeep
+.env
+/php.ini
+/database-data/
+/php-server.pid
+/php-error.log
